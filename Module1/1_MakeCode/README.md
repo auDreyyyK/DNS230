@@ -1,16 +1,23 @@
-# Cours 1 – Module 1
+# Cours 1 – Module 1 : Veilleuse tactile
 
 ## Description de l'exercice
 
-Lors de ce cours, ma coéquipière et moi avons réalisé une veilleuse tactile qui change de couleur quand tu touche au différente étoile. Vu que je sais déjà codé grace à ma formation en developpement d'application mobile, j'ai laissé la partit du code à ma coéquipière.
-Le prototype à été réalisé à l'aide de matériaux qu'on a chez soi. La veilleuse etait une boite en carton que j'ai paint. Les partit qu'on touche pour changé la couleur sont des des fils électrique sandwiché entre un bout de tape et de papier alluminuim. On n'a pas le code puisqu'on a réaliser nos projets dans le même fichier mais on a une vidéo du produit final.
+Lors de ce cours, ma coéquipière et moi avons réalisé une veilleuse tactile qui change de couleur lorsqu'on touche les différentes étoiles. Ayant déjà des connaissances en programmation grâce à ma formation en développement d'applications mobiles, j'ai laissé ma coéquipière s'occuper du code, tandis que je me suis concentré sur la réalisation physique du prototype.
+
+## Intention de design
+
+L'objectif était de créer une veilleuse à la fois décorative, ludique et interactive. L'utilisation des étoiles comme interface tactile permet de créer une interaction intuitive avec l'objet, tout en rappelant l'univers de la nuit et du sommeil.
+
+## Fonctionnement
+
+Le prototype a été réalisé à partir de matériaux facilement accessibles à la maison. La structure de la veilleuse est constituée d'une boîte en carton que j'ai peinte. Les étoiles tactiles sont fabriquées à partir de fils électriques placés entre du ruban adhésif et du papier aluminium. Lorsqu'on touche une étoile, la veilleuse change de couleur.
 
 ## Ce que j'ai appris
 
-J'ai appris à assembler un cirquit électrique. 
+Cet exercice m'a permis d'apprendre à assembler un circuit électrique et à fabriquer des interfaces tactiles à partir de matériaux simples. J'ai également pu explorer le lien entre la programmation, l'électronique et la conception physique d'un objet interactif.
 
 ## Résultat du projet
 
-Voici le résultat de mon exercice.
+Malheureusement, nous n'avons plus accès au code source, puisque nous avons réalisé les projets suivants dans le même fichier sans conserver les versions précédentes. Cependant, nous avons conservé une vidéo du prototype final.
 
-![Veilleuse](veilleuse.mov)
+[Voir la vidéo de la veilleuse](veilleuse.mov)
