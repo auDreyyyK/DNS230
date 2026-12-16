@@ -13,4 +13,4 @@ J'ai appris à assembler un cirquit électrique.
 
 Voici le résultat de mon exercice.
 
-![Mon projet](veilleuse.mov)
+![Veilleuse](veilleuse.mov)
